@@ -1,0 +1,23 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="MauiAppTempoAgora.MainPage">
+
+    <ScrollView>
+        <VerticalStackLayout
+            Padding="30,0"
+            Spacing="25">
+
+            <Entry x:Name="txt_cidade" />
+            <Button Text="Buscar" Clicked="Button_Clicked" />
+
+            <Label x:Name="lbl_res" />
+
+            <Label x:Name="descricao" Text="" FontSize="Medium" HorizontalOptions="Center" Margin="0, 5, 0, 0"/>
+            <Label x:Name="vento" Text="" FontSize="Medium" HorizontalOptions="Center" Margin="0, 5, 0, 0"/>
+            <Label x:Name="visibilidade" Text="" FontSize="Medium" HorizontalOptions="Center" Margin="0, 5, 0, 0"/>
+
+        </VerticalStackLayout>
+    </ScrollView>
+
+</ContentPage>
