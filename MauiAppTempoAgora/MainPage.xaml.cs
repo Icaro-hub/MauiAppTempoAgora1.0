@@ -37,10 +37,9 @@ namespace MauiAppTempoAgora
                                          $"Por do Sol: {t.sunset} \n" +
                                          $"Temp Máx: {t.temp_max} \n" +
                                          $"Temp Min: {t.temp_min} \n";
-
-                        descricao.Text = $"Descrição: {t.description}";
-                        vento.Text = $"Velocidade do Vento: {t.speed}";
-                        visibilidade.Text = $"Visibilidade: {t.visibility}";
+                        descricao.Text = $"Descrição: {t.description} ";
+                            vento.Text = $"Velocidade do Vento: {t.speed}";
+                     visibilidade.Text = $"Visibilidade: {t.visibility}";
 
                         lbl_res.Text = dados_previsao;
 
